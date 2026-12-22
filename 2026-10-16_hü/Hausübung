@@ -1,0 +1,13 @@
+# Themenwahl Statistik
+
+## 1. tidyverse
+
+Welche Unterschiede bestehen zwischen verschiedenen Datengruppen, und wie lassen sich diese Unterschiede mit den Funktionen des tidyverse berechnen und visuell darstellen?
+
+## 2. Boxplot
+
+Wie zeigt ein Boxplot Unterschiede in Verteilung, Streuung und Ausreißern zwischen mehreren Gruppen?
+
+## 3. Normalverteilung
+
+Passt eine gemessene Variable näherungsweise einer Normalverteilung, und kann man die Häufigkeiten oder Wahrscheinlichkeiten mit R angemessen berechnen?
